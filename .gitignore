@@ -1,0 +1,21 @@
+# .NET
+cvinsight.Server/bin/
+cvinsight.Server/obj/
+cvinsight.Server/.env
+cvinsight.Server/cvinsight.Server.http
+
+# Angular
+cvinsight.client/node_modules/
+cvinsight.client/dist/
+cvinsight.client/.angular/
+
+# IDE
+.vs/
+.vscode/
+*.user
+*.suo
+*.DotSettings.user
+
+# OS
+.DS_Store
+Thumbs.db
